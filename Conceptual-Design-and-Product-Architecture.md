@@ -14,7 +14,7 @@
 
 
 ## FUNCTION TREE
-![FUNCTION TREE](https://github.com/OM-VISHNUDAS-PRABHU/item-sorting-team-6/blob/main/CONCEPT%20GENRATION%20AND%20ARCHITECTURE/Capture.PNG)
+![FUNCTION TREE](https://github.com/M-Division-2020-2021-Even/Repo_06/blob/main/Conceptual%20Design%20and%20Product%20Architecture/Capture.PNG)
 
 
 ### SUBSYSTEM INDETIFIED
